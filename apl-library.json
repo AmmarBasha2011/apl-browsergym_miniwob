@@ -1,0 +1,20 @@
+{
+  "name": "browsergym_miniwob",
+  "package": "browsergym-miniwob",
+  "version": "1.0.0",
+  "title": "مكتبة browsergym_miniwob للغة APL",
+  "description": "مكتبة browsergym_miniwob للغة APL. كلمات عربية للغة APL تلف حزمة browsergym.",
+  "entry": "browsergym_miniwob_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "browsergym-miniwob"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "browsergym_miniwob"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-browsergym_miniwob"
+}
